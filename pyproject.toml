@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "slam_gpt"
+name = "llm-playground"
 version = "0.1.0"
-description = "Introducing SLaM-GPT: A pico-version of the famous decoder-only generative model from OpenAI GPT-3. It stands for 'Small Language Model GPT'."
+description = "An experimental playground mainly to experiment with miniature LLM architectures (or SLM) to try and evaluate the isolated impact of different architectural components & decisions."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -27,4 +27,4 @@ dependencies = [
 ]
 
 [tool.setuptools]
-packages = ["slam_gpt"]
+packages = ["llm_playground"]
